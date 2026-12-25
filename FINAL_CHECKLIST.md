@@ -37,12 +37,13 @@ Mah Noor Fatima, FA23-BCS-043. A box is ticked only after the item was run and c
 - [x] `evidence/logs.txt`
 - [x] API base URL and secrets stored as Vercel environment variables, none committed
 - [x] Website deployed to Vercel with the correct footer
-- [ ] API connected to its hosted database
-- [ ] Live health check returns 200
-- [ ] Live login, booking, 409 and staff restriction verified
+- [x] API connected to its hosted database
+- [x] Live health check returns 200
+- [x] Live login, booking, 409 and staff restriction verified
+- [ ] Latest commit deployed (the live site runs the build before a small booking form width change)
 
 ## Submission
 
 - [x] Public GitHub repository opens without signing in
-- [ ] All screenshots captured from the live site
-- [ ] Word document created and checked
+- [x] Page, footer and health screenshots captured from the live site (test and log evidence is from the local run)
+- [x] Word document created and checked

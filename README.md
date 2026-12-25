@@ -5,6 +5,9 @@ CSC337 Advanced Web Technologies, Final Term Project
 
 Variant 3: the resource (A) is a **clinic slot**, the booking (B) is an **appointment**, and booking a slot that is already taken returns **HTTP 409**.
 
+- Live website: https://csc337-clinic-booking.vercel.app
+- Health check: https://csc337-clinic-booking.vercel.app/api/health
+
 ## What is in this repository
 
 | Path | Contents |

@@ -19,3 +19,6 @@ playwright-report/
 # Written by next dev
 AGENTS.md
 CLAUDE.md
+
+# Submission document, kept separate from the source
+*.docx
