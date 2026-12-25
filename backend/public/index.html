@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CUI Clinic Booking</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><div class="eyebrow">CUI • CAMPUS RESOURCE SERVICE</div><h1>Clinic Slot Booking</h1><p>Browse clinic availability and manage appointments.</p></div><div id="session" class="session hidden"><span id="who"></span><button id="logout" class="outline">Log out</button></div></header>
+<main>
+<section id="loginPanel" class="panel login">
+<h2 id="authTitle">Sign in</h2><p class="muted" id="authDescription">Sign in to manage your clinic appointments, or create a student account.</p>
+<form id="loginForm">
+<label id="nameField" class="hidden">Full name<input id="name" type="text" minlength="2" maxlength="80" autocomplete="name"></label>
+<label>Email<input id="email" type="email" autocomplete="email" required></label>
+<label>Password<input id="password" type="password" minlength="8" autocomplete="current-password" required></label>
+<button class="primary" id="authSubmit">Login</button>
+</form>
+<p class="auth-switch"><span id="authSwitchText">New student?</span> <button type="button" class="link-button" id="authToggle">Create an account</button></p>
+<div class="demo"><b>Demo accounts (for testing)</b><br>Student: student@cui.edu.pk / Student123!<br>Staff: staff@cui.edu.pk / Staff123!<br>Admin: admin@cui.edu.pk / Admin123!</div>
+</section>
+<div id="app" class="hidden">
+<div class="toolbar"><div><b id="welcome"></b><p class="muted" id="roleInfo"></p></div><button id="addSlot" class="primary hidden">＋ Add clinic slot</button></div>
+<section class="panel"><h2>Clinic slot catalogue</h2><p class="muted">Catalogue resource A — Clinic Slot</p><div id="slots" class="grid"></div></section>
+<section class="panel"><h2 id="apptHeading">Appointments</h2><p class="muted">Booking resource B — Appointment</p><div id="appointments"></div></section>
+</div>
+<div id="toast" role="status"></div>
+</main>
+<dialog id="slotDialog"><form id="slotForm"><h3 id="dialogTitle">Add clinic slot</h3><label>Clinic name<input id="clinicName" value="CUI Clinic" required></label><label>Date<input id="date" type="date" required></label><div class="two"><label>Start<input id="startTime" type="time" required></label><label>End<input id="endTime" type="time" required></label></div><label>Capacity<input id="capacity" type="number" min="1" value="1" required></label><div class="actions"><button type="button" id="closeDialog" class="secondary">Cancel</button><button class="primary">Save slot</button></div></form></dialog>
+<script src="/socket.io/socket.io.js"></script><script src="app.js"></script>
+</body></html>

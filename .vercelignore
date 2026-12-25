@@ -1,0 +1,8 @@
+backend
+evidence
+e2e
+tests
+*.docx
+*.zip
+.e2e
+.env*
